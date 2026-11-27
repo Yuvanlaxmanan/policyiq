@@ -1,0 +1,34 @@
+# Node / Frontend
+node_modules/
+frontend/dist/
+
+# Python / Backend
+venv/
+__pycache__/
+*.pyc
+.env
+backend/app/uploads/
+backend/app/chroma_db/
+
+# OS / IDE / Misc
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+*.log
+
+# Build artifacts
+build/
+
+yarn.lock
+package-lock.json
+
+# Test caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Secrets / credentials
+*.pem
+*.key

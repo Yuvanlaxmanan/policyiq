@@ -1,0 +1,10 @@
+# INFORMATION SECURITY & DATA GOVERNANCE RULEBOOK
+
+## SECTION 1: ACCESS CONTROL AND PASSWORD REQUIREMENTS
+All employee accounts must enforce Multi-Factor Authentication (MFA) via hardware security key or authenticator app. SMS verification is prohibited. Passwords must be at least 16 characters in length, including uppercase letters, numbers, and special symbols, and must be rotated every 90 days. Sharing credentials, even within the same team, is a Level 1 security violation resulting in immediate suspension.
+
+## SECTION 2: DEVICE ENCRYPTION AND BRING-YOUR-OWN-DEVICE (BYOD)
+All corporate laptops and mobile devices accessing internal systems must have full-disk encryption enabled (BitLocker on Windows, FileVault on macOS). Personal devices (BYOD) are restricted to viewing corporate email and calendar only via Mobile Device Management (MDM) with remote wipe capability enabled. Connecting unapproved USB thumb drives or external storage media to corporate endpoints is strictly blocked by endpoint security agents.
+
+## SECTION 3: INCIDENT REPORTING PROTOCOL
+Any suspected data breach, phishing compromise, lost corporate device, or unauthorized disclosure of customer PII must be reported to security-incident@company.com and the Security Operations Center (SOC) within 60 minutes of detection. Failure to report a known security breach within the mandatory 1-hour window constitutes gross negligence.
